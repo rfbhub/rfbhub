@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T09:01:54.811Z",
+  "updated": "2026-11-29T18:02:21.695Z",
   "rosterCount": 20,
   "mplusCount": 33,
   "guild": {
@@ -122,7 +122,7 @@
           "realm": 39
         },
         "mythic": {
-          "world": 2171,
+          "world": 2172,
           "region": 667,
           "realm": 42
         }
@@ -1836,10 +1836,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-28T22:30:47.248Z",
-        "updated_at": "2026-11-28T22:30:47.248Z",
-        "source": "s3",
-        "item_level_equipped": 334,
+        "created_at": "2026-11-29T05:00:46.000Z",
+        "updated_at": "2026-11-29T05:00:46.000Z",
+        "source": "db",
+        "item_level_equipped": 334.562,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -2302,9 +2302,7 @@
               }
             ],
             "bonuses": [
-              13334,
               13693,
-              6652,
               13698,
               12854
             ]
@@ -2312,6 +2310,7 @@
           "feet": {
             "item_id": 268261,
             "item_level": 334,
+            "enchant": 8019,
             "icon": "inv_boot_leather_raidmonkulatek_d_01",
             "name": "Bespittled Slitherslippers",
             "item_quality": 4,
@@ -2326,8 +2325,16 @@
             "domination_shards": [],
             "gems": [],
             "gems_detail": [],
-            "enchants": [],
-            "enchants_detail": [],
+            "enchants": [
+              8019
+            ],
+            "enchants_detail": [
+              {
+                "id": 244009,
+                "name": "Enchant Boots - Farstrider's Hunt",
+                "icon": "inv_12_profession_enchanting_enchantedvellum_blue"
+              }
+            ],
             "bonuses": [
               6652,
               13662,
@@ -2422,10 +2429,10 @@
             ]
           },
           "trinket1": {
-            "item_id": 270173,
-            "item_level": 344,
-            "icon": "inv_121_trinket_raid_ulatek_trolltablet",
-            "name": "Zul'jin's Guillotine Technique",
+            "item_id": 281215,
+            "item_level": 341,
+            "icon": "inv_misc_questionmark",
+            "name": "Twisted Horror's Tendril",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -2441,9 +2448,9 @@
             "enchants": [],
             "enchants_detail": [],
             "bonuses": [
-              42,
-              13335,
-              13848
+              6652,
+              13334,
+              12856
             ]
           },
           "trinket2": {
@@ -2490,7 +2497,8 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689
+              8689,
+              8052
             ],
             "enchants_detail": [
               {
@@ -2524,7 +2532,8 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689
+              8689,
+              8052
             ],
             "enchants_detail": [
               {
@@ -3750,15 +3759,15 @@
       "name": "Nøør",
       "race": "Night Elf",
       "class": "Druid",
-      "active_spec_name": "Guardian",
-      "active_spec_role": "TANK",
+      "active_spec_name": "Feral",
+      "active_spec_role": "DPS",
       "gender": "female",
       "faction": "alliance",
       "achievement_points": 14205,
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/tichondrius/174/247294126-avatar.jpg?alt=/wow/static/images/2d/avatar/4-1.jpg",
       "region": "us",
       "realm": "Tichondrius",
-      "last_crawled_at": "2026-11-29T01:05:51.000Z",
+      "last_crawled_at": "2026-11-29T12:07:42.000Z",
       "profile_url": "https://raiderio.com/characters/us/tichondrius/Nøør",
       "profile_banner": "alliancebanner1",
       "mythic_plus_scores_by_season": [
@@ -3770,7 +3779,7 @@
             "healer": 1223.8,
             "tank": 3767.9,
             "spec_0": 3510.8,
-            "spec_1": 0,
+            "spec_1": 431.6,
             "spec_2": 3767.9,
             "spec_3": 1223.8
           },
@@ -3796,8 +3805,8 @@
               "color": "#ae38e3"
             },
             "spec_1": {
-              "score": 0,
-              "color": "#ffffff"
+              "score": 431.6,
+              "color": "#efffe9"
             },
             "spec_2": {
               "score": 3767.9,
@@ -4245,10 +4254,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-29T08:51:38.000Z",
-        "updated_at": "2026-11-29T08:51:38.000Z",
-        "source": "db",
-        "item_level_equipped": 334.812,
+        "created_at": "2026-11-29T12:07:45.082Z",
+        "updated_at": "2026-11-29T12:07:45.082Z",
+        "source": "s3",
+        "item_level_equipped": 334,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -4809,8 +4818,7 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689,
-              8052
+              8689
             ],
             "enchants_detail": [
               {
@@ -10965,7 +10973,7 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/illidan/21/233682453-avatar.jpg?alt=/wow/static/images/2d/avatar/3-0.jpg",
       "region": "us",
       "realm": "Illidan",
-      "last_crawled_at": "2026-11-28T16:49:46.000Z",
+      "last_crawled_at": "2026-11-29T17:55:48.000Z",
       "profile_url": "https://raiderio.com/characters/us/illidan/Hashmaker",
       "profile_banner": "classbanner_paladin1",
       "mythic_plus_scores_by_season": [
@@ -11452,10 +11460,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-28T22:24:48.000Z",
-        "updated_at": "2026-11-28T22:24:48.000Z",
-        "source": "db",
-        "item_level_equipped": 337.25,
+        "created_at": "2026-11-24T18:24:37.762Z",
+        "updated_at": "2026-11-24T18:24:37.762Z",
+        "source": "s3",
+        "item_level_equipped": 337,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -12037,8 +12045,7 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689,
-              8052
+              8689
             ],
             "enchants_detail": [
               {
@@ -13350,29 +13357,29 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/zuljin/79/268282447-avatar.jpg?alt=/wow/static/images/2d/avatar/4-0.jpg",
       "region": "us",
       "realm": "Zul'jin",
-      "last_crawled_at": "2026-11-28T14:04:40.000Z",
+      "last_crawled_at": "2026-11-29T14:00:41.000Z",
       "profile_url": "https://raiderio.com/characters/us/zuljin/Hexxbone",
       "profile_banner": "alliancebanner1",
       "mythic_plus_scores_by_season": [
         {
           "season": "season-mn-2",
           "scores": {
-            "all": 3844.3,
-            "dps": 3844.3,
+            "all": 3844.7,
+            "dps": 3844.7,
             "healer": 0,
             "tank": 2849.6,
             "spec_0": 2849.6,
-            "spec_1": 3844.3,
-            "spec_2": 3271.2,
+            "spec_1": 3844.7,
+            "spec_2": 3295.2,
             "spec_3": 0
           },
           "segments": {
             "all": {
-              "score": 3844.3,
+              "score": 3844.7,
               "color": "#de5596"
             },
             "dps": {
-              "score": 3844.3,
+              "score": 3844.7,
               "color": "#de5596"
             },
             "healer": {
@@ -13388,12 +13395,12 @@
               "color": "#4f8fbc"
             },
             "spec_1": {
-              "score": 3844.3,
+              "score": 3844.7,
               "color": "#de5596"
             },
             "spec_2": {
-              "score": 3271.2,
-              "color": "#7559e6"
+              "score": 3295.2,
+              "color": "#7c55e7"
             },
             "spec_3": {
               "score": 0,
@@ -13674,6 +13681,60 @@
           "role": "dps"
         },
         {
+          "dungeon": "The Blinding Vale",
+          "short_name": "BV",
+          "mythic_level": 19,
+          "completed_at": "2026-11-29T15:22:33.000Z",
+          "clear_time_ms": 1744919,
+          "keystone_run_id": 26704955,
+          "par_time_ms": 1800999,
+          "num_keystone_upgrades": 1,
+          "map_challenge_mode_id": 584,
+          "zone_id": 16359,
+          "zone_expansion_id": 11,
+          "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/inv_achievement_dungeon_lightbloom.jpg",
+          "background_image_url": "https://cdn.raiderio.net/images/dungeons/expansion11/base/the-blinding-vale.jpg",
+          "score": 471.1,
+          "affixes": [
+            {
+              "id": 10,
+              "name": "Fortified",
+              "description": "Non-boss enemies have 20% more health and inflict up to 20% increased damage.",
+              "icon": "ability_toughness",
+              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_toughness.jpg",
+              "wowhead_url": "https://wowhead.com/affix=10"
+            },
+            {
+              "id": 9,
+              "name": "Tyrannical",
+              "description": "Bosses have 25% more health. Bosses and their minions inflict up to 15% increased damage.",
+              "icon": "achievement_boss_archaedas",
+              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/achievement_boss_archaedas.jpg",
+              "wowhead_url": "https://wowhead.com/affix=9"
+            },
+            {
+              "id": 147,
+              "name": "Xal'atath's Guile",
+              "description": "Xal'atath betrays players, revoking her bargains while making deaths subtract 15 seconds from time remaining.",
+              "icon": "ability_racial_chillofnight",
+              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_racial_chillofnight.jpg",
+              "wowhead_url": "https://wowhead.com/affix=147"
+            }
+          ],
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/26704955-19-the-blinding-vale",
+          "spec": {
+            "id": 251,
+            "name": "Frost",
+            "slug": "frost",
+            "class_id": 6,
+            "role": "dps",
+            "is_melee": true,
+            "patch": "3.0.0",
+            "ordinal": 1
+          },
+          "role": "dps"
+        },
+        {
           "dungeon": "Kings' Rest",
           "short_name": "KR",
           "mythic_level": 19,
@@ -13715,60 +13776,6 @@
             }
           ],
           "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/22663833-19-kings-rest",
-          "spec": {
-            "id": 251,
-            "name": "Frost",
-            "slug": "frost",
-            "class_id": 6,
-            "role": "dps",
-            "is_melee": true,
-            "patch": "3.0.0",
-            "ordinal": 1
-          },
-          "role": "dps"
-        },
-        {
-          "dungeon": "The Blinding Vale",
-          "short_name": "BV",
-          "mythic_level": 19,
-          "completed_at": "2026-11-03T20:41:27.000Z",
-          "clear_time_ms": 1763699,
-          "keystone_run_id": 24586645,
-          "par_time_ms": 1800999,
-          "num_keystone_upgrades": 1,
-          "map_challenge_mode_id": 584,
-          "zone_id": 16359,
-          "zone_expansion_id": 11,
-          "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/inv_achievement_dungeon_lightbloom.jpg",
-          "background_image_url": "https://cdn.raiderio.net/images/dungeons/expansion11/base/the-blinding-vale.jpg",
-          "score": 470.8,
-          "affixes": [
-            {
-              "id": 9,
-              "name": "Tyrannical",
-              "description": "Bosses have 25% more health. Bosses and their minions inflict up to 15% increased damage.",
-              "icon": "achievement_boss_archaedas",
-              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/achievement_boss_archaedas.jpg",
-              "wowhead_url": "https://wowhead.com/affix=9"
-            },
-            {
-              "id": 10,
-              "name": "Fortified",
-              "description": "Non-boss enemies have 20% more health and inflict up to 20% increased damage.",
-              "icon": "ability_toughness",
-              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_toughness.jpg",
-              "wowhead_url": "https://wowhead.com/affix=10"
-            },
-            {
-              "id": 147,
-              "name": "Xal'atath's Guile",
-              "description": "Xal'atath betrays players, revoking her bargains while making deaths subtract 15 seconds from time remaining.",
-              "icon": "ability_racial_chillofnight",
-              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_racial_chillofnight.jpg",
-              "wowhead_url": "https://wowhead.com/affix=147"
-            }
-          ],
-          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/24586645-19-the-blinding-vale",
           "spec": {
             "id": 251,
             "name": "Frost",
@@ -13837,8 +13844,8 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-28T17:13:01.000Z",
-        "updated_at": "2026-11-28T17:13:01.000Z",
+        "created_at": "2026-11-29T17:34:29.000Z",
+        "updated_at": "2026-11-29T17:34:29.000Z",
         "source": "db",
         "item_level_equipped": 337.062,
         "item_level_total": 0,
@@ -14380,10 +14387,10 @@
             ]
           },
           "trinket1": {
-            "item_id": 281215,
+            "item_id": 270173,
             "item_level": 341,
-            "icon": "inv_misc_questionmark",
-            "name": "Twisted Horror's Tendril",
+            "icon": "inv_121_trinket_raid_ulatek_trolltablet",
+            "name": "Zul'jin's Guillotine Technique",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -14430,11 +14437,11 @@
             ]
           },
           "mainhand": {
-            "item_id": 268209,
+            "item_id": 268213,
             "item_level": 341,
-            "enchant": 3368,
-            "icon": "inv_axe_1h_ulatek_d_01",
-            "name": "Aman'muso, Warlord's Vengeance",
+            "enchant": 6245,
+            "icon": "inv_axe_2h_ulatek_d_01",
+            "name": "Maze-roa, Warlord's Fury",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -14448,43 +14455,13 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              3368,
+              6245,
               8052
             ],
             "enchants_detail": [],
             "bonuses": [
               6652,
               13334,
-              12856
-            ]
-          },
-          "offhand": {
-            "item_id": 268202,
-            "item_level": 341,
-            "enchant": 3847,
-            "icon": "inv_sword_1h_ulatek_d_01",
-            "name": "Jaw of the Shackled Goddess",
-            "item_quality": 4,
-            "is_legendary": false,
-            "is_azerite_armor": false,
-            "azerite_powers": [],
-            "corruption": {
-              "added": 0,
-              "resisted": 0,
-              "total": 0
-            },
-            "domination_shards": [],
-            "gems": [],
-            "gems_detail": [],
-            "enchants": [
-              3847,
-              8052
-            ],
-            "enchants_detail": [],
-            "bonuses": [
-              6652,
-              13334,
-              13847,
               12856
             ]
           }
