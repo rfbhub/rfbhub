@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T00:34:23.995Z",
+  "updated": "2026-11-30T10:05:51.487Z",
   "rosterCount": 20,
   "mplusCount": 33,
   "guild": {
@@ -630,10 +630,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-28T05:56:51.065Z",
-        "updated_at": "2026-11-28T05:56:51.065Z",
-        "source": "s3",
-        "item_level_equipped": 331,
+        "created_at": "2026-11-30T02:41:54.000Z",
+        "updated_at": "2026-11-30T02:41:54.000Z",
+        "source": "db",
+        "item_level_equipped": 335.812,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -788,10 +788,10 @@
             ]
           },
           "back": {
-            "item_id": 239656,
-            "item_level": 331,
-            "icon": "inv_cape_cloth_questbloodelf_b_01",
-            "name": "Adherent's Silken Shroud",
+            "item_id": 271550,
+            "item_level": 334,
+            "icon": "inv_cape_cloth_raidpriestulatek_d_01",
+            "name": "Drape of the Cosmic Penitent",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -807,73 +807,22 @@
             "enchants": [],
             "enchants_detail": [],
             "bonuses": [
-              12214,
-              13667,
-              12497,
-              13751,
-              14001,
-              8960,
-              12384,
-              8790,
-              13836
+              6652,
+              13335,
+              12854,
+              1587
             ]
           },
           "chest": {
             "item_id": 271558,
-            "item_level": 321,
+            "item_level": 334,
             "enchant": 7987,
             "icon": "inv_robe_cloth_raidpriestulatek_d_01",
             "name": "Cosmic Penitent's Eclipsing Robes",
             "item_quality": 4,
             "is_legendary": false,
-            "is_azerite_armor": true,
-            "azerite_powers": [
-              {
-                "id": 580,
-                "spell": {
-                  "id": 0,
-                  "school": 0,
-                  "icon": "inv_misc_questionmark",
-                  "name": "Unknown",
-                  "rank": null
-                },
-                "tier": 999
-              },
-              {
-                "id": 580,
-                "spell": {
-                  "id": 0,
-                  "school": 0,
-                  "icon": "inv_misc_questionmark",
-                  "name": "Unknown",
-                  "rank": null
-                },
-                "tier": 999
-              },
-              {
-                "id": 580,
-                "spell": {
-                  "id": 0,
-                  "school": 0,
-                  "icon": "inv_misc_questionmark",
-                  "name": "Unknown",
-                  "rank": null
-                },
-                "tier": 999
-              },
-              {
-                "id": 580,
-                "spell": {
-                  "id": 0,
-                  "school": 0,
-                  "icon": "inv_misc_questionmark",
-                  "name": "Unknown",
-                  "rank": null
-                },
-                "tier": 999
-              },
-              null
-            ],
+            "is_azerite_armor": false,
+            "azerite_powers": [],
             "corruption": {
               "added": 0,
               "resisted": 0,
@@ -894,19 +843,18 @@
               }
             ],
             "bonuses": [
-              12846,
+              13334,
               6652,
-              13440,
               13690,
               13698,
-              1574
+              12854
             ]
           },
           "waist": {
-            "item_id": 268257,
-            "item_level": 334,
-            "icon": "inv_belt_cloth_raidwarlockulatek_d_01",
-            "name": "Caustic Chain-Wrapped Sash",
+            "item_id": 239649,
+            "item_level": 331,
+            "icon": "inv_belt_cloth_questbloodelf_b_01",
+            "name": "Martyr's Waistwrap",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -917,16 +865,30 @@
               "total": 0
             },
             "domination_shards": [],
-            "gems": [],
-            "gems_detail": [],
+            "gems": [
+              240908
+            ],
+            "gems_detail": [
+              {
+                "id": 240908,
+                "name": "16 Crit & 7 Mast",
+                "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_void_red"
+              }
+            ],
             "enchants": [],
             "enchants_detail": [],
             "bonuses": [
-              6652,
-              13696,
-              13662,
-              13334,
-              12854
+              12214,
+              13667,
+              13695,
+              12497,
+              13751,
+              14001,
+              8960,
+              12384,
+              8791,
+              13836,
+              13696
             ]
           },
           "shirt": {
@@ -993,7 +955,8 @@
           },
           "hands": {
             "item_id": 271556,
-            "item_level": 321,
+            "item_level": 334,
+            "enchant": 8730,
             "icon": "inv_glove_cloth_raidpriestulatek_d_01",
             "name": "Cosmic Penitent's Celestial Grips",
             "item_quality": 4,
@@ -1009,20 +972,28 @@
             "tier": "36",
             "gems": [],
             "gems_detail": [],
-            "enchants": [],
-            "enchants_detail": [],
+            "enchants": [
+              8730
+            ],
+            "enchants_detail": [
+              {
+                "id": 283998,
+                "name": "|cnIQ4:Ancient Hash'ey Battle Art: Eye of the Lynx|r",
+                "icon": "inv_10_inscription2_repcontracts_trade_archaeology_apexisscroll_uprez_color3"
+              }
+            ],
             "bonuses": [
               13334,
-              6652,
               13691,
+              6652,
               13697,
-              12846
+              12854
             ]
           },
           "legs": {
             "item_id": 271554,
             "item_level": 334,
-            "enchant": 7935,
+            "enchant": 7937,
             "icon": "inv_pant_cloth_raidpriestulatek_d_01",
             "name": "Enveloping Legwraps of the Cosmic Penitent",
             "item_quality": 4,
@@ -1039,29 +1010,31 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              7935
+              7937
             ],
             "enchants_detail": [
               {
-                "id": 240133,
-                "name": "41 Int & 115 Sta",
-                "icon": "inv_tailoring_spellthread_orange_spellthread"
+                "id": 240155,
+                "name": "41 Int & +% Mana",
+                "icon": "inv_12_tailoring_spellthread_violet_spellthread"
               }
             ],
             "bonuses": [
               13334,
-              13693,
               6652,
+              12854,
+              14049,
+              13693,
               13698,
-              12854
+              1587
             ]
           },
           "feet": {
-            "item_id": 268255,
-            "item_level": 321,
+            "item_id": 268218,
+            "item_level": 334,
             "enchant": 7993,
-            "icon": "inv_boot_cloth_raidmageulatek_d_01",
-            "name": "Cackling Soultreads",
+            "icon": "inv_boot_cloth_raidpriestulatek_d_01",
+            "name": "Nek'zali's Spiritwalkers",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -1088,15 +1061,15 @@
               6652,
               13662,
               13334,
-              12846
+              12854
             ]
           },
           "finger1": {
-            "item_id": 272147,
-            "item_level": 321,
-            "enchant": 8025,
-            "icon": "inv_121_jewelry_ring01_purple",
-            "name": "Colubrine Band",
+            "item_id": 272148,
+            "item_level": 334,
+            "enchant": 7967,
+            "icon": "inv_121_jewelry_ring03_purple",
+            "name": "Anguine Gyre",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -1108,37 +1081,36 @@
             },
             "domination_shards": [],
             "gems": [
-              240892
+              240908
             ],
             "gems_detail": [
               {
-                "id": 240892,
-                "name": "16 Haste & 7 Mast",
-                "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_void_green"
+                "id": 240908,
+                "name": "16 Crit & 7 Mast",
+                "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_void_red"
               }
             ],
             "enchants": [
-              8025
+              7967
             ],
             "enchants_detail": [
               {
-                "id": 244015,
-                "name": "Enchant Ring - Silvermoon's Alacrity",
+                "id": 243957,
+                "name": "Enchant Ring - Eyes of the Eagle",
                 "icon": "inv_12_profession_enchanting_enchantedvellum_blue"
               }
             ],
             "bonuses": [
-              6652,
               13668,
-              12846
+              12854
             ]
           },
           "finger2": {
-            "item_id": 252258,
-            "item_level": 321,
-            "enchant": 8025,
-            "icon": "inv_12_jewelry_devouringhost_ring_bronze2",
-            "name": "Sickening Signet of Atroxus",
+            "item_id": 268249,
+            "item_level": 334,
+            "enchant": 7967,
+            "icon": "inv_121_jewelry_ring01_purple",
+            "name": "Vile Alchemist's Band",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -1150,38 +1122,37 @@
             },
             "domination_shards": [],
             "gems": [
-              240892
+              240908
             ],
             "gems_detail": [
               {
-                "id": 240892,
-                "name": "16 Haste & 7 Mast",
-                "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_void_green"
+                "id": 240908,
+                "name": "16 Crit & 7 Mast",
+                "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_void_red"
               }
             ],
             "enchants": [
-              8025
+              7967
             ],
             "enchants_detail": [
               {
-                "id": 244015,
-                "name": "Enchant Ring - Silvermoon's Alacrity",
+                "id": 243957,
+                "name": "Enchant Ring - Eyes of the Eagle",
                 "icon": "inv_12_profession_enchanting_enchantedvellum_blue"
               }
             ],
             "bonuses": [
-              13440,
-              6652,
+              41,
               13668,
-              12699,
-              12846
+              13334,
+              12854
             ]
           },
           "trinket1": {
-            "item_id": 280835,
+            "item_id": 270162,
             "item_level": 341,
-            "icon": "inv_misc_questionmark",
-            "name": "Sigil of the Impending Eclipse",
+            "icon": "inv_121_trinket_raid_ulatek_ritualvessel",
+            "name": "Soulcoiler Ritual Vessel",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -1203,10 +1174,10 @@
             ]
           },
           "trinket2": {
-            "item_id": 270167,
+            "item_id": 270164,
             "item_level": 341,
-            "icon": "inv_tradeskillitem_sorcererswater",
-            "name": "Wavecaller's Seastone",
+            "icon": "inv_10_tailoring_bag1_color2",
+            "name": "Gebbo's Bottomless Bag",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -1222,7 +1193,7 @@
             "enchants": [],
             "enchants_detail": [],
             "bonuses": [
-              42,
+              6652,
               13334,
               12856
             ]
@@ -1246,7 +1217,8 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8039
+              8039,
+              8052
             ],
             "enchants_detail": [
               {
@@ -1262,10 +1234,10 @@
             ]
           },
           "offhand": {
-            "item_id": 268197,
+            "item_id": 268263,
             "item_level": 341,
             "icon": "inv_offhand_1h_ulatek_d_01",
-            "name": "Spine of the Hissing Abyss",
+            "name": "Frostscale's Mystic Frond",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -4252,9 +4224,9 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-30T00:27:18.312Z",
-        "updated_at": "2026-11-30T00:27:18.312Z",
-        "source": "s3",
+        "created_at": "2026-11-30T03:30:27.000Z",
+        "updated_at": "2026-11-30T03:30:27.000Z",
+        "source": "db",
         "item_level_equipped": 334,
         "item_level_total": 0,
         "artifact_traits": 0,
@@ -4548,7 +4520,7 @@
               12497,
               13751,
               14001,
-              8791,
+              8793,
               13836,
               13696
             ]
@@ -4816,7 +4788,8 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689
+              8689,
+              8052
             ],
             "enchants_detail": [
               {
@@ -4891,11 +4864,11 @@
       "active_spec_role": "DPS",
       "gender": "female",
       "faction": "alliance",
-      "achievement_points": 21430,
+      "achievement_points": 21440,
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/moon-guard/241/181244913-avatar.jpg?alt=/wow/static/images/2d/avatar/4-1.jpg",
       "region": "us",
       "realm": "Moon Guard",
-      "last_crawled_at": "2026-11-26T01:56:35.000Z",
+      "last_crawled_at": "2026-11-30T07:31:50.000Z",
       "profile_url": "https://raiderio.com/characters/us/moon-guard/Cyberiajk",
       "profile_banner": "alliancebanner1",
       "mythic_plus_scores_by_season": [
@@ -5382,10 +5355,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-28T02:59:50.000Z",
-        "updated_at": "2026-11-28T02:59:50.000Z",
-        "source": "db",
-        "item_level_equipped": 334.375,
+        "created_at": "2026-11-30T07:31:51.605Z",
+        "updated_at": "2026-11-30T07:31:51.605Z",
+        "source": "s3",
+        "item_level_equipped": 334,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -5942,10 +5915,10 @@
             ]
           },
           "trinket1": {
-            "item_id": 270173,
+            "item_id": 281215,
             "item_level": 341,
-            "icon": "inv_121_trinket_raid_ulatek_trolltablet",
-            "name": "Zul'jin's Guillotine Technique",
+            "icon": "inv_misc_questionmark",
+            "name": "Twisted Horror's Tendril",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -6010,8 +5983,7 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689,
-              8052
+              8689
             ],
             "enchants_detail": [
               {
@@ -6045,8 +6017,7 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689,
-              8052
+              8689
             ],
             "enchants_detail": [
               {
@@ -9733,7 +9704,7 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/stormrage/8/255143176-avatar.jpg?alt=/wow/static/images/2d/avatar/4-1.jpg",
       "region": "us",
       "realm": "Stormrage",
-      "last_crawled_at": "2026-11-27T06:17:38.000Z",
+      "last_crawled_at": "2026-11-30T07:32:01.000Z",
       "profile_url": "https://raiderio.com/characters/us/stormrage/Envenumb",
       "profile_banner": "classbanner_rogue1",
       "mythic_plus_scores_by_season": [
@@ -10220,10 +10191,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-25T19:14:38.513Z",
-        "updated_at": "2026-11-25T19:14:38.513Z",
+        "created_at": "2026-11-30T07:32:02.084Z",
+        "updated_at": "2026-11-30T07:32:02.084Z",
         "source": "s3",
-        "item_level_equipped": 336,
+        "item_level_equipped": 295,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -10235,11 +10206,11 @@
         },
         "items": {
           "head": {
-            "item_id": 271510,
-            "item_level": 334,
-            "enchant": 8017,
-            "icon": "inv_helm_leather_raidrogueulatek_d_01",
-            "name": "Chosen Bloodslayer's Spirit Shroud",
+            "item_id": 244555,
+            "item_level": 288,
+            "enchant": 7991,
+            "icon": "inv_helm_leather_questbloodelf_b_01",
+            "name": "Thalassian Competitor's Leather Mask",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": true,
@@ -10276,43 +10247,42 @@
               "total": 0
             },
             "domination_shards": [],
-            "tier": "36",
             "gems": [
-              240906
+              240902
             ],
             "gems_detail": [
               {
-                "id": 240906,
-                "name": "16 Crit & 7 Haste",
-                "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_nature_red"
+                "id": 240902,
+                "name": "16 Mast & 7 Vers",
+                "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_frost_purple"
               }
             ],
             "enchants": [
-              8017
+              7991
             ],
             "enchants_detail": [
               {
-                "id": 244007,
-                "name": "Enchant Helm - Empowered Rune of Avoidance",
+                "id": 243981,
+                "name": "Enchant Helm - Empowered Blessing of Speed",
                 "icon": "inv_12_profession_enchanting_enchantedvellum_blue"
               }
             ],
             "bonuses": [
-              13334,
-              6652,
-              13696,
-              13847,
-              13692,
-              13698,
-              12854,
-              13695
+              12245,
+              13760,
+              13554,
+              13576,
+              12496,
+              13766,
+              13658,
+              8794
             ]
           },
           "neck": {
-            "item_id": 268265,
-            "item_level": 341,
-            "icon": "inv_121_jewelry_neck03_green",
-            "name": "Aqirbane Reliquary",
+            "item_id": 240952,
+            "item_level": 285,
+            "icon": "inv_12_profession_jewelcrafting_necklace2_silver",
+            "name": "Thalassian Competitor's Amulet",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -10324,41 +10294,82 @@
             },
             "domination_shards": [],
             "gems": [
-              240983,
-              240906
+              241144
             ],
             "gems_detail": [
               {
-                "id": 240983,
-                "name": "32 Primary",
-                "icon": "inv_12_profession_jewelcrafting_epic_gem_cut_green"
-              },
-              {
-                "id": 240906,
-                "name": "16 Crit & 7 Haste",
-                "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_nature_red"
+                "id": 241144,
+                "name": "23 Primary / +5% Damage Reduction when affected by Crowd Control",
+                "icon": "inv_misc_cutgemsuperior6"
               }
             ],
             "enchants": [],
             "enchants_detail": [],
             "bonuses": [
-              6652,
-              13668,
-              13334,
-              13987,
-              12856
+              12245,
+              13760,
+              12495,
+              13766,
+              13658,
+              8794
             ]
           },
           "shoulder": {
             "item_id": 271508,
-            "item_level": 334,
-            "enchant": 8031,
+            "item_level": 308,
+            "enchant": 7973,
             "icon": "inv_shoulder_leather_raidrogueulatek_d_01",
             "name": "Chosen Bloodslayer's Voodoo Guards",
             "item_quality": 4,
             "is_legendary": false,
-            "is_azerite_armor": false,
-            "azerite_powers": [],
+            "is_azerite_armor": true,
+            "azerite_powers": [
+              {
+                "id": 580,
+                "spell": {
+                  "id": 0,
+                  "school": 0,
+                  "icon": "inv_misc_questionmark",
+                  "name": "Unknown",
+                  "rank": null
+                },
+                "tier": 999
+              },
+              {
+                "id": 580,
+                "spell": {
+                  "id": 0,
+                  "school": 0,
+                  "icon": "inv_misc_questionmark",
+                  "name": "Unknown",
+                  "rank": null
+                },
+                "tier": 999
+              },
+              {
+                "id": 580,
+                "spell": {
+                  "id": 0,
+                  "school": 0,
+                  "icon": "inv_misc_questionmark",
+                  "name": "Unknown",
+                  "rank": null
+                },
+                "tier": 999
+              },
+              {
+                "id": 580,
+                "spell": {
+                  "id": 0,
+                  "school": 0,
+                  "icon": "inv_misc_questionmark",
+                  "name": "Unknown",
+                  "rank": null
+                },
+                "tier": 999
+              },
+              null
+            ],
             "corruption": {
               "added": 0,
               "resisted": 0,
@@ -10369,27 +10380,29 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8031
+              7973
             ],
             "enchants_detail": [
               {
-                "id": 244021,
-                "name": "Enchant Shoulders - Silvermoon's Mending",
+                "id": 243963,
+                "name": "Enchant Shoulders - Akil'zon's Swiftness",
                 "icon": "inv_12_profession_enchanting_enchantedvellum_blue"
               }
             ],
             "bonuses": [
-              12854,
+              13452,
+              13658,
+              12838,
               13694,
               13697,
-              1587
+              1561
             ]
           },
           "back": {
-            "item_id": 268253,
-            "item_level": 344,
-            "icon": "inv_cape_leather_raidrogueulatek_d_01",
-            "name": "Silken Voodoo Drape",
+            "item_id": 239678,
+            "item_level": 288,
+            "icon": "inv_cape_cloth_questbloodelf_b_01",
+            "name": "Thalassian Competitor's Cloth Cloak",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -10405,68 +10418,26 @@
             "enchants": [],
             "enchants_detail": [],
             "bonuses": [
-              6652,
-              13662,
-              13335,
-              13848
+              12245,
+              13760,
+              12496,
+              13766,
+              13658,
+              8960,
+              12384,
+              8794
             ]
           },
           "chest": {
             "item_id": 271513,
-            "item_level": 334,
+            "item_level": 321,
             "enchant": 7987,
             "icon": "inv_chest_leather_raidrogueulatek_d_01",
             "name": "Chosen Bloodslayer's Banded Poncho",
             "item_quality": 4,
             "is_legendary": false,
-            "is_azerite_armor": true,
-            "azerite_powers": [
-              {
-                "id": 580,
-                "spell": {
-                  "id": 0,
-                  "school": 0,
-                  "icon": "inv_misc_questionmark",
-                  "name": "Unknown",
-                  "rank": null
-                },
-                "tier": 999
-              },
-              {
-                "id": 580,
-                "spell": {
-                  "id": 0,
-                  "school": 0,
-                  "icon": "inv_misc_questionmark",
-                  "name": "Unknown",
-                  "rank": null
-                },
-                "tier": 999
-              },
-              {
-                "id": 580,
-                "spell": {
-                  "id": 0,
-                  "school": 0,
-                  "icon": "inv_misc_questionmark",
-                  "name": "Unknown",
-                  "rank": null
-                },
-                "tier": 999
-              },
-              {
-                "id": 580,
-                "spell": {
-                  "id": 0,
-                  "school": 0,
-                  "icon": "inv_misc_questionmark",
-                  "name": "Unknown",
-                  "rank": null
-                },
-                "tier": 999
-              },
-              null
-            ],
+            "is_azerite_armor": false,
+            "azerite_powers": [],
             "corruption": {
               "added": 0,
               "resisted": 0,
@@ -10487,19 +10458,18 @@
               }
             ],
             "bonuses": [
-              13334,
               6652,
-              14049,
+              13440,
               13690,
-              13698,
-              12854
+              13658,
+              12846
             ]
           },
           "waist": {
-            "item_id": 268227,
-            "item_level": 334,
-            "icon": "inv_belt_leather_raidrogueulatek_d_01",
-            "name": "Unpossessed Skullsash",
+            "item_id": 244557,
+            "item_level": 288,
+            "icon": "inv_belt_leather_questbloodelf_b_01",
+            "name": "Thalassian Competitor's Leather Belt",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -10510,16 +10480,29 @@
               "total": 0
             },
             "domination_shards": [],
-            "gems": [],
-            "gems_detail": [],
+            "gems": [
+              240902
+            ],
+            "gems_detail": [
+              {
+                "id": 240902,
+                "name": "16 Mast & 7 Vers",
+                "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_frost_purple"
+              }
+            ],
             "enchants": [],
             "enchants_detail": [],
             "bonuses": [
-              6652,
-              13696,
-              13662,
-              13335,
-              12854
+              12245,
+              13760,
+              13554,
+              13576,
+              12496,
+              13766,
+              13658,
+              8960,
+              12384,
+              8794
             ]
           },
           "shirt": {
@@ -10544,10 +10527,10 @@
             "bonuses": []
           },
           "wrist": {
-            "item_id": 244576,
-            "item_level": 331,
+            "item_id": 244560,
+            "item_level": 288,
             "icon": "inv_bracer_leather_questbloodelf_b_01",
-            "name": "Silvermoon Agent's Deflectors",
+            "name": "Thalassian Competitor's Leather Wristwraps",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -10559,35 +10542,32 @@
             },
             "domination_shards": [],
             "gems": [
-              240906
+              240902
             ],
             "gems_detail": [
               {
-                "id": 240906,
-                "name": "16 Crit & 7 Haste",
-                "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_nature_red"
+                "id": 240902,
+                "name": "16 Mast & 7 Vers",
+                "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_frost_purple"
               }
             ],
             "enchants": [],
             "enchants_detail": [],
             "bonuses": [
-              12214,
-              13667,
-              13695,
-              12497,
-              13751,
-              14001,
-              8960,
-              12384,
-              8790,
-              13836,
-              13696
+              12245,
+              13760,
+              13554,
+              13576,
+              12496,
+              13766,
+              13658,
+              8794
             ]
           },
           "hands": {
             "item_id": 271511,
-            "item_level": 334,
-            "enchant": 8730,
+            "item_level": 308,
+            "enchant": 8727,
             "icon": "inv_glove_leather_raidrogueulatek_d_01",
             "name": "Chosen Bloodslayer's Fanged Grips",
             "item_quality": 4,
@@ -10604,27 +10584,26 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8730
+              8727
             ],
             "enchants_detail": [
               {
-                "id": 283998,
-                "name": "|cnIQ4:Ancient Hash'ey Battle Art: Eye of the Lynx|r",
-                "icon": "inv_10_inscription2_repcontracts_trade_archaeology_apexisscroll_uprez_color3"
+                "id": 280563,
+                "name": "|cnIQ4:Ancient Hash'ey Battle Art: Falco Strikes|r",
+                "icon": "inv_10_inscription2_repcontracts_trade_archaeology_apexisscroll_uprez"
               }
             ],
             "bonuses": [
-              6652,
-              13335,
-              12854,
+              13452,
+              13658,
               13691,
               13697,
-              1587
+              12838
             ]
           },
           "legs": {
             "item_id": 271509,
-            "item_level": 334,
+            "item_level": 308,
             "enchant": 8159,
             "icon": "inv_pant_leather_raidrogueulatek_d_01",
             "name": "Chosen Bloodslayer's Reinforced Pants",
@@ -10652,19 +10631,19 @@
               }
             ],
             "bonuses": [
-              13334,
+              13452,
+              13658,
               13693,
-              6652,
               13698,
-              12854
+              12838
             ]
           },
           "feet": {
-            "item_id": 244569,
-            "item_level": 331,
-            "enchant": 7963,
+            "item_id": 244553,
+            "item_level": 288,
+            "enchant": 8019,
             "icon": "inv_boot_leather_questbloodelf_b_01",
-            "name": "Silvermoon Agent's Sneakers",
+            "name": "Thalassian Competitor's Leather Boots",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -10678,31 +10657,30 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              7963
+              8019
             ],
             "enchants_detail": [
               {
-                "id": 243953,
-                "name": "Enchant Boots - Lynx's Dexterity",
+                "id": 244009,
+                "name": "Enchant Boots - Farstrider's Hunt",
                 "icon": "inv_12_profession_enchanting_enchantedvellum_blue"
               }
             ],
             "bonuses": [
-              12214,
-              13667,
-              12497,
-              13751,
-              14001,
-              8790,
-              13836
+              12245,
+              13760,
+              12496,
+              13766,
+              13658,
+              8794
             ]
           },
           "finger1": {
-            "item_id": 281029,
-            "item_level": 334,
-            "enchant": 7967,
-            "icon": "inv_misc_questionmark",
-            "name": "Band of the Swarmcaller",
+            "item_id": 240951,
+            "item_level": 288,
+            "enchant": 7969,
+            "icon": "inv_12_profession_jewelcrafting_ring1_silver",
+            "name": "Thalassian Competitor's Signet",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -10714,38 +10692,40 @@
             },
             "domination_shards": [],
             "gems": [
-              240906
+              240902
             ],
             "gems_detail": [
               {
-                "id": 240906,
-                "name": "16 Crit & 7 Haste",
-                "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_nature_red"
+                "id": 240902,
+                "name": "16 Mast & 7 Vers",
+                "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_frost_purple"
               }
             ],
             "enchants": [
-              7967
+              7969
             ],
             "enchants_detail": [
               {
-                "id": 243957,
-                "name": "Enchant Ring - Eyes of the Eagle",
+                "id": 243959,
+                "name": "Enchant Ring - Zul'jin's Mast",
                 "icon": "inv_12_profession_enchanting_enchantedvellum_blue"
               }
             ],
             "bonuses": [
-              6652,
-              13668,
-              13334,
-              12854
+              12245,
+              13760,
+              12496,
+              13766,
+              13658,
+              8794
             ]
           },
           "finger2": {
-            "item_id": 268252,
-            "item_level": 334,
-            "enchant": 7967,
-            "icon": "inv_121_jewelry_ring03_red",
-            "name": "Apex Brute's Claw Ring",
+            "item_id": 240951,
+            "item_level": 285,
+            "enchant": 7969,
+            "icon": "inv_12_profession_jewelcrafting_ring1_silver",
+            "name": "Thalassian Competitor's Signet",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -10757,37 +10737,39 @@
             },
             "domination_shards": [],
             "gems": [
-              240906
+              240902
             ],
             "gems_detail": [
               {
-                "id": 240906,
-                "name": "16 Crit & 7 Haste",
-                "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_nature_red"
+                "id": 240902,
+                "name": "16 Mast & 7 Vers",
+                "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_frost_purple"
               }
             ],
             "enchants": [
-              7967
+              7969
             ],
             "enchants_detail": [
               {
-                "id": 243957,
-                "name": "Enchant Ring - Eyes of the Eagle",
+                "id": 243959,
+                "name": "Enchant Ring - Zul'jin's Mast",
                 "icon": "inv_12_profession_enchanting_enchantedvellum_blue"
               }
             ],
             "bonuses": [
-              6652,
-              13668,
-              13334,
-              12854
+              12245,
+              13760,
+              12495,
+              13766,
+              13658,
+              8794
             ]
           },
           "trinket1": {
-            "item_id": 270175,
-            "item_level": 341,
-            "icon": "inv_121_trinket_raid_ulatek_heart",
-            "name": "Voracious Heart of Ula'tek",
+            "item_id": 270605,
+            "item_level": 308,
+            "icon": "ability_pvp_gladiatormedallion",
+            "name": "Venomous Gladiator's Medallion",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -10803,16 +10785,16 @@
             "enchants": [],
             "enchants_detail": [],
             "bonuses": [
-              40,
-              13334,
-              12856
+              13658,
+              13452,
+              12838
             ]
           },
           "trinket2": {
-            "item_id": 281215,
-            "item_level": 341,
-            "icon": "inv_misc_questionmark",
-            "name": "Twisted Horror's Tendril",
+            "item_id": 270602,
+            "item_level": 308,
+            "icon": "spell_holy_championsbond",
+            "name": "Venomous Gladiator's Badge of Ferocity",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -10828,17 +10810,17 @@
             "enchants": [],
             "enchants_detail": [],
             "bonuses": [
-              6652,
-              13334,
-              12856
+              13658,
+              13452,
+              12838
             ]
           },
           "mainhand": {
-            "item_id": 271093,
-            "item_level": 341,
-            "enchant": 8689,
-            "icon": "inv_knife_1h_ulatekfang_d_01_poison",
-            "name": "Zatha'tek, Breath of Corruption",
+            "item_id": 237910,
+            "item_level": 288,
+            "enchant": 8039,
+            "icon": "inv_knife_1h_questbloodelf_b_02",
+            "name": "Thalassian Competitor's Knife",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -10852,27 +10834,30 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689
+              8039
             ],
             "enchants_detail": [
               {
-                "id": 273072,
-                "name": "Rite of the Hash'ey",
+                "id": 244029,
+                "name": "Enchant Weapon - Acuity of the Ren'dorei",
                 "icon": "inv_12_profession_enchanting_enchantedvellum_purple"
               }
             ],
             "bonuses": [
-              6652,
-              13334,
-              12856
+              12245,
+              13760,
+              12496,
+              13766,
+              13658,
+              8794
             ]
           },
           "offhand": {
-            "item_id": 237837,
-            "item_level": 337,
-            "enchant": 8689,
+            "item_id": 237910,
+            "item_level": 288,
+            "enchant": 8039,
             "icon": "inv_knife_1h_questbloodelf_b_02",
-            "name": "Farstrider's Mercy",
+            "name": "Thalassian Competitor's Knife",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -10886,26 +10871,22 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689
+              8039
             ],
             "enchants_detail": [
               {
-                "id": 273072,
-                "name": "Rite of the Hash'ey",
+                "id": 244029,
+                "name": "Enchant Weapon - Acuity of the Ren'dorei",
                 "icon": "inv_12_profession_enchanting_enchantedvellum_purple"
               }
             ],
             "bonuses": [
-              12214,
-              13667,
-              13852,
-              12497,
-              13751,
-              14001,
-              13771,
-              8960,
-              8790,
-              13836
+              12245,
+              13760,
+              12496,
+              13766,
+              13658,
+              8794
             ]
           }
         }
@@ -11458,10 +11439,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-24T18:24:37.762Z",
-        "updated_at": "2026-11-24T18:24:37.762Z",
-        "source": "s3",
-        "item_level_equipped": 337,
+        "created_at": "2026-11-30T03:26:08.000Z",
+        "updated_at": "2026-11-30T03:26:08.000Z",
+        "source": "db",
+        "item_level_equipped": 337.625,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -12026,7 +12007,7 @@
           },
           "mainhand": {
             "item_id": 268213,
-            "item_level": 341,
+            "item_level": 344,
             "enchant": 8689,
             "icon": "inv_axe_2h_ulatek_d_01",
             "name": "Maze-roa, Warlord's Fury",
@@ -12043,7 +12024,8 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689
+              8689,
+              8052
             ],
             "enchants_detail": [
               {
@@ -12054,9 +12036,8 @@
             ],
             "bonuses": [
               6652,
-              13334,
-              13696,
-              12856
+              13335,
+              13848
             ]
           }
         }
@@ -13355,7 +13336,7 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/zuljin/79/268282447-avatar.jpg?alt=/wow/static/images/2d/avatar/4-0.jpg",
       "region": "us",
       "realm": "Zul'jin",
-      "last_crawled_at": "2026-11-29T14:00:41.000Z",
+      "last_crawled_at": "2026-11-30T03:29:55.000Z",
       "profile_url": "https://raiderio.com/characters/us/zuljin/Hexxbone",
       "profile_banner": "alliancebanner1",
       "mythic_plus_scores_by_season": [
@@ -13842,10 +13823,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-29T20:17:48.000Z",
-        "updated_at": "2026-11-29T20:17:48.000Z",
-        "source": "db",
-        "item_level_equipped": 337.062,
+        "created_at": "2026-11-29T14:00:44.630Z",
+        "updated_at": "2026-11-29T14:00:44.630Z",
+        "source": "s3",
+        "item_level_equipped": 337,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -14453,8 +14434,7 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              3368,
-              8052
+              3368
             ],
             "enchants_detail": [],
             "bonuses": [
@@ -14482,8 +14462,7 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              3847,
-              8052
+              3847
             ],
             "enchants_detail": [],
             "bonuses": [
@@ -15043,8 +15022,8 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-29T19:33:52.000Z",
-        "updated_at": "2026-11-29T19:33:52.000Z",
+        "created_at": "2026-11-30T02:43:56.000Z",
+        "updated_at": "2026-11-30T02:43:56.000Z",
         "source": "db",
         "item_level_equipped": 336.438,
         "item_level_total": 0,
@@ -15753,29 +15732,29 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/bleeding-hollow/165/267239845-avatar.jpg?alt=/wow/static/images/2d/avatar/3-0.jpg",
       "region": "us",
       "realm": "Bleeding Hollow",
-      "last_crawled_at": "2026-11-29T00:24:13.000Z",
+      "last_crawled_at": "2026-11-30T01:59:54.000Z",
       "profile_url": "https://raiderio.com/characters/us/bleeding-hollow/Hersin",
       "profile_banner": "alliancebanner1",
       "mythic_plus_scores_by_season": [
         {
           "season": "season-mn-2",
           "scores": {
-            "all": 4154,
-            "dps": 4154,
+            "all": 4157.9,
+            "dps": 4157.9,
             "healer": 0,
             "tank": 3797.6,
-            "spec_0": 4154,
+            "spec_0": 4157.9,
             "spec_1": 3271.5,
             "spec_2": 3797.6,
             "spec_3": 0
           },
           "segments": {
             "all": {
-              "score": 4154,
+              "score": 4157.9,
               "color": "#f6714a"
             },
             "dps": {
-              "score": 4154,
+              "score": 4157.9,
               "color": "#f6714a"
             },
             "healer": {
@@ -15787,7 +15766,7 @@
               "color": "#d950a1"
             },
             "spec_0": {
-              "score": 4154,
+              "score": 4157.9,
               "color": "#f6714a"
             },
             "spec_1": {
@@ -15969,6 +15948,60 @@
           "role": "dps"
         },
         {
+          "dungeon": "Ruby Life Pools",
+          "short_name": "RLP",
+          "mythic_level": 22,
+          "completed_at": "2026-11-30T07:29:46.000Z",
+          "clear_time_ms": 1510331,
+          "keystone_run_id": 26742557,
+          "par_time_ms": 1680999,
+          "num_keystone_upgrades": 1,
+          "map_challenge_mode_id": 399,
+          "zone_id": 14063,
+          "zone_expansion_id": 9,
+          "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/achievement_dungeon_lifepools.jpg",
+          "background_image_url": "https://cdn.raiderio.net/images/dungeons/expansion9/base/ruby-life-pools.jpg",
+          "score": 518.8,
+          "affixes": [
+            {
+              "id": 10,
+              "name": "Fortified",
+              "description": "Non-boss enemies have 20% more health and inflict up to 20% increased damage.",
+              "icon": "ability_toughness",
+              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_toughness.jpg",
+              "wowhead_url": "https://wowhead.com/affix=10"
+            },
+            {
+              "id": 9,
+              "name": "Tyrannical",
+              "description": "Bosses have 25% more health. Bosses and their minions inflict up to 15% increased damage.",
+              "icon": "achievement_boss_archaedas",
+              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/achievement_boss_archaedas.jpg",
+              "wowhead_url": "https://wowhead.com/affix=9"
+            },
+            {
+              "id": 147,
+              "name": "Xal'atath's Guile",
+              "description": "Xal'atath betrays players, revoking her bargains while making deaths subtract 15 seconds from time remaining.",
+              "icon": "ability_racial_chillofnight",
+              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_racial_chillofnight.jpg",
+              "wowhead_url": "https://wowhead.com/affix=147"
+            }
+          ],
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/26742557-22-ruby-life-pools",
+          "spec": {
+            "id": 71,
+            "name": "Arms",
+            "slug": "arms",
+            "class_id": 1,
+            "role": "dps",
+            "is_melee": true,
+            "patch": "1.0.0",
+            "ordinal": 0
+          },
+          "role": "dps"
+        },
+        {
           "dungeon": "Murder Row",
           "short_name": "MR",
           "mythic_level": 22,
@@ -16023,6 +16056,60 @@
           "role": "dps"
         },
         {
+          "dungeon": "Voidscar Arena",
+          "short_name": "VSA",
+          "mythic_level": 22,
+          "completed_at": "2026-11-30T05:41:28.000Z",
+          "clear_time_ms": 1680290,
+          "keystone_run_id": 26739711,
+          "par_time_ms": 1800999,
+          "num_keystone_upgrades": 1,
+          "map_challenge_mode_id": 585,
+          "zone_id": 16425,
+          "zone_expansion_id": 11,
+          "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/inv_achievement_dungeon_voidscararena.jpg",
+          "background_image_url": "https://cdn.raiderio.net/images/dungeons/expansion11/base/voidscar-arena.jpg",
+          "score": 517.5,
+          "affixes": [
+            {
+              "id": 10,
+              "name": "Fortified",
+              "description": "Non-boss enemies have 20% more health and inflict up to 20% increased damage.",
+              "icon": "ability_toughness",
+              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_toughness.jpg",
+              "wowhead_url": "https://wowhead.com/affix=10"
+            },
+            {
+              "id": 9,
+              "name": "Tyrannical",
+              "description": "Bosses have 25% more health. Bosses and their minions inflict up to 15% increased damage.",
+              "icon": "achievement_boss_archaedas",
+              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/achievement_boss_archaedas.jpg",
+              "wowhead_url": "https://wowhead.com/affix=9"
+            },
+            {
+              "id": 147,
+              "name": "Xal'atath's Guile",
+              "description": "Xal'atath betrays players, revoking her bargains while making deaths subtract 15 seconds from time remaining.",
+              "icon": "ability_racial_chillofnight",
+              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_racial_chillofnight.jpg",
+              "wowhead_url": "https://wowhead.com/affix=147"
+            }
+          ],
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/26739711-22-voidscar-arena",
+          "spec": {
+            "id": 71,
+            "name": "Arms",
+            "slug": "arms",
+            "class_id": 1,
+            "role": "dps",
+            "is_melee": true,
+            "patch": "1.0.0",
+            "ordinal": 0
+          },
+          "role": "dps"
+        },
+        {
           "dungeon": "Den of Nalorakk",
           "short_name": "DON",
           "mythic_level": 22,
@@ -16064,114 +16151,6 @@
             }
           ],
           "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/24117673-22-den-of-nalorakk",
-          "spec": {
-            "id": 71,
-            "name": "Arms",
-            "slug": "arms",
-            "class_id": 1,
-            "role": "dps",
-            "is_melee": true,
-            "patch": "1.0.0",
-            "ordinal": 0
-          },
-          "role": "dps"
-        },
-        {
-          "dungeon": "Ruby Life Pools",
-          "short_name": "RLP",
-          "mythic_level": 22,
-          "completed_at": "2026-11-25T06:11:14.000Z",
-          "clear_time_ms": 1609026,
-          "keystone_run_id": 26419551,
-          "par_time_ms": 1680999,
-          "num_keystone_upgrades": 1,
-          "map_challenge_mode_id": 399,
-          "zone_id": 14063,
-          "zone_expansion_id": 9,
-          "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/achievement_dungeon_lifepools.jpg",
-          "background_image_url": "https://cdn.raiderio.net/images/dungeons/expansion9/base/ruby-life-pools.jpg",
-          "score": 516.6,
-          "affixes": [
-            {
-              "id": 10,
-              "name": "Fortified",
-              "description": "Non-boss enemies have 20% more health and inflict up to 20% increased damage.",
-              "icon": "ability_toughness",
-              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_toughness.jpg",
-              "wowhead_url": "https://wowhead.com/affix=10"
-            },
-            {
-              "id": 9,
-              "name": "Tyrannical",
-              "description": "Bosses have 25% more health. Bosses and their minions inflict up to 15% increased damage.",
-              "icon": "achievement_boss_archaedas",
-              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/achievement_boss_archaedas.jpg",
-              "wowhead_url": "https://wowhead.com/affix=9"
-            },
-            {
-              "id": 147,
-              "name": "Xal'atath's Guile",
-              "description": "Xal'atath betrays players, revoking her bargains while making deaths subtract 15 seconds from time remaining.",
-              "icon": "ability_racial_chillofnight",
-              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_racial_chillofnight.jpg",
-              "wowhead_url": "https://wowhead.com/affix=147"
-            }
-          ],
-          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/26419551-22-ruby-life-pools",
-          "spec": {
-            "id": 71,
-            "name": "Arms",
-            "slug": "arms",
-            "class_id": 1,
-            "role": "dps",
-            "is_melee": true,
-            "patch": "1.0.0",
-            "ordinal": 0
-          },
-          "role": "dps"
-        },
-        {
-          "dungeon": "Voidscar Arena",
-          "short_name": "VSA",
-          "mythic_level": 22,
-          "completed_at": "2026-11-02T03:57:50.000Z",
-          "clear_time_ms": 1764714,
-          "keystone_run_id": 24315261,
-          "par_time_ms": 1800999,
-          "num_keystone_upgrades": 1,
-          "map_challenge_mode_id": 585,
-          "zone_id": 16425,
-          "zone_expansion_id": 11,
-          "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/inv_achievement_dungeon_voidscararena.jpg",
-          "background_image_url": "https://cdn.raiderio.net/images/dungeons/expansion11/base/voidscar-arena.jpg",
-          "score": 515.7,
-          "affixes": [
-            {
-              "id": 10,
-              "name": "Fortified",
-              "description": "Non-boss enemies have 20% more health and inflict up to 20% increased damage.",
-              "icon": "ability_toughness",
-              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_toughness.jpg",
-              "wowhead_url": "https://wowhead.com/affix=10"
-            },
-            {
-              "id": 9,
-              "name": "Tyrannical",
-              "description": "Bosses have 25% more health. Bosses and their minions inflict up to 15% increased damage.",
-              "icon": "achievement_boss_archaedas",
-              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/achievement_boss_archaedas.jpg",
-              "wowhead_url": "https://wowhead.com/affix=9"
-            },
-            {
-              "id": 147,
-              "name": "Xal'atath's Guile",
-              "description": "Xal'atath betrays players, revoking her bargains while making deaths subtract 15 seconds from time remaining.",
-              "icon": "ability_racial_chillofnight",
-              "icon_url": "https://cdn.raiderio.net/images/wow/icons/large/ability_racial_chillofnight.jpg",
-              "wowhead_url": "https://wowhead.com/affix=147"
-            }
-          ],
-          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/24315261-22-voidscar-arena",
           "spec": {
             "id": 71,
             "name": "Arms",
@@ -16240,10 +16219,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-29T00:29:06.000Z",
-        "updated_at": "2026-11-29T00:29:06.000Z",
+        "created_at": "2026-11-30T08:47:18.000Z",
+        "updated_at": "2026-11-30T08:47:18.000Z",
         "source": "db",
-        "item_level_equipped": 336.25,
+        "item_level_equipped": 337.062,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -16398,10 +16377,10 @@
             ]
           },
           "back": {
-            "item_id": 239656,
-            "item_level": 331,
-            "icon": "inv_cape_cloth_questbloodelf_b_01",
-            "name": "Adherent's Silken Shroud",
+            "item_id": 268253,
+            "item_level": 344,
+            "icon": "inv_cape_leather_raidrogueulatek_d_01",
+            "name": "Silken Voodoo Drape",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -16417,14 +16396,10 @@
             "enchants": [],
             "enchants_detail": [],
             "bonuses": [
-              12214,
-              13667,
-              12497,
-              13751,
-              14001,
-              12715,
-              8793,
-              13836
+              6652,
+              13662,
+              13335,
+              13848
             ]
           },
           "chest": {
@@ -39628,10 +39603,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-29T21:06:18.000Z",
-        "updated_at": "2026-11-29T21:06:18.000Z",
+        "created_at": "2026-11-30T01:31:08.000Z",
+        "updated_at": "2026-11-30T01:31:08.000Z",
         "source": "db",
-        "item_level_equipped": 332.688,
+        "item_level_equipped": 333.312,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -39728,7 +39703,7 @@
           },
           "neck": {
             "item_id": 268265,
-            "item_level": 334,
+            "item_level": 341,
             "icon": "inv_121_jewelry_neck03_green",
             "name": "Aqirbane Reliquary",
             "item_quality": 4,
@@ -39764,7 +39739,7 @@
               13668,
               13334,
               13987,
-              12854
+              12856
             ]
           },
           "shoulder": {
@@ -39993,10 +39968,10 @@
             ]
           },
           "hands": {
-            "item_id": 244583,
-            "item_level": 331,
-            "icon": "inv_glove_mail_questbloodelf_b_01",
-            "name": "Farstrider's Sharpened Claws",
+            "item_id": 271484,
+            "item_level": 334,
+            "icon": "inv_glove_mail_raidshamanulatek_d_01",
+            "name": "Hexing Grips of the Ophidian Oracle",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -40007,18 +39982,18 @@
               "total": 0
             },
             "domination_shards": [],
+            "tier": "36",
             "gems": [],
             "gems_detail": [],
             "enchants": [],
             "enchants_detail": [],
             "bonuses": [
-              12214,
-              13667,
-              12497,
-              13751,
-              14001,
-              8793,
-              13836
+              13334,
+              6652,
+              14049,
+              13691,
+              13697,
+              12854
             ]
           },
           "legs": {
