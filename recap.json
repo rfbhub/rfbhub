@@ -1,18 +1,32 @@
 {
-  "generated": "2026-11-30T04:01:38.834Z",
-  "weekStart": "2026-11-23",
-  "weekEnd": "2026-11-30",
+  "generated": "2026-12-01T11:36:32.268Z",
+  "weekStart": "2026-11-24",
+  "weekEnd": "2026-12-01",
   "seasonName": "Midnight S2",
   "raidName": "The Venomous Abyss",
   "guildName": "Rolling For Blame",
   "categories": {
     "topClimbers": [
       {
+        "name": "Hersin",
+        "class": "Warrior",
+        "previous": 4137,
+        "current": 4170,
+        "gain": 33
+      },
+      {
         "name": "Alàthris",
         "class": "Rogue",
         "previous": 4008,
-        "current": 4038,
-        "gain": 30
+        "current": 4039,
+        "gain": 31
+      },
+      {
+        "name": "Hexxbone",
+        "class": "Death Knight",
+        "previous": 3833,
+        "current": 3859,
+        "gain": 26
       },
       {
         "name": "Hashmaker",
@@ -27,23 +41,16 @@
         "previous": 3873,
         "current": 3896,
         "gain": 23
-      },
-      {
-        "name": "Hersin",
-        "class": "Warrior",
-        "previous": 4133,
-        "current": 4154,
-        "gain": 22
       }
     ],
     "parseSpotlight": [
       {
-        "name": "Drób",
-        "class": "Druid",
+        "name": "Hexxbone",
+        "class": "Death Knight",
         "difficulty": "Mythic",
-        "previous": 23,
-        "current": 48,
-        "gain": 25
+        "previous": 70,
+        "current": 97,
+        "gain": 27
       },
       {
         "name": "Crackle",
@@ -54,32 +61,23 @@
         "gain": 14
       },
       {
-        "name": "Blimpi",
-        "class": "Warlock",
+        "name": "Drób",
+        "class": "Druid",
         "difficulty": "Mythic",
-        "previous": 30,
-        "current": 37,
-        "gain": 7
+        "previous": 48,
+        "current": 57,
+        "gain": 9
       },
       {
-        "name": "Deadscythe",
-        "class": "Demon Hunter",
+        "name": "Undaüntëd",
+        "class": "Priest",
         "difficulty": "Mythic",
-        "previous": 40,
-        "current": 45,
-        "gain": 5
+        "previous": 60,
+        "current": 68,
+        "gain": 8
       }
     ],
     "newPinkParses": [
-      {
-        "name": "Hersin",
-        "class": "Warrior",
-        "boss": "Nymrissa Wavecaller",
-        "parse": 99,
-        "previousParse": 90,
-        "difficulty": "Mythic",
-        "dps": 143113
-      },
       {
         "name": "Crackle",
         "class": "Evoker",
@@ -90,13 +88,31 @@
         "dps": 49063
       }
     ],
+    "newOrangeParses": [
+      {
+        "name": "Hexxbone",
+        "class": "Death Knight",
+        "boss": "Nymrissa Wavecaller",
+        "parse": 96,
+        "previousParse": 42,
+        "difficulty": "Mythic",
+        "dps": 249391
+      }
+    ],
     "gearMovers": [
+      {
+        "name": "Drób",
+        "class": "Druid",
+        "previous": 292,
+        "current": 336.4,
+        "gain": 44.4
+      },
       {
         "name": "Minichong",
         "class": "Shaman",
-        "previous": 328.2,
+        "previous": 327,
         "current": 333.3,
-        "gain": 5.1
+        "gain": 6.3
       }
     ],
     "highKeyPushers": [
@@ -117,44 +133,36 @@
       {
         "name": "Nøør",
         "class": "Druid",
-        "spec": "Guardian",
+        "spec": "Balance",
         "ilvl": 334,
         "rio": 3780,
-        "progression": "8/8 H"
-      },
-      {
-        "name": "Cyberiajk",
-        "class": "Rogue",
-        "spec": "Subtlety",
-        "ilvl": 334.4,
-        "rio": 3624,
         "progression": "8/8 H"
       }
     ]
   },
   "summary": {
-    "totalRaiders": 20,
-    "rosterDelta": 2,
-    "avgRio": 3552,
-    "rioDelta": 22,
-    "avgIlvl": 334.7,
-    "ilvlDelta": 0.1,
-    "avgMythicParse": 56,
-    "parseDelta": -2,
-    "mythicRaidersCount": 19,
-    "totalMythicKills": 115,
+    "totalRaiders": 19,
+    "rosterDelta": 1,
+    "avgRio": 3550,
+    "rioDelta": 19,
+    "avgIlvl": 332.6,
+    "ilvlDelta": 0.5,
+    "avgMythicParse": 61,
+    "parseDelta": 4,
+    "mythicRaidersCount": 18,
+    "totalMythicKills": 114,
     "highestKey": 23,
     "highestKeyPlayer": "Hersin",
     "highestKeyClass": "Warrior",
-    "enchantPct": 90,
-    "fullyEnchanted": 18,
+    "enchantPct": 89,
+    "fullyEnchanted": 17,
     "parseDistribution": {
       "pink": 6,
-      "orange": 5,
-      "purple": 31,
-      "blue": 32
+      "orange": 6,
+      "purple": 35,
+      "blue": 29
     },
-    "totalCategories": 6,
-    "totalHighlights": 15
+    "totalCategories": 7,
+    "totalHighlights": 16
   }
 }
