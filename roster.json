@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:02:03.415Z",
+  "updated": "2026-12-02T11:02:26.045Z",
   "rosterCount": 19,
   "mplusCount": 33,
   "guild": {
@@ -122,8 +122,8 @@
           "realm": 39
         },
         "mythic": {
-          "world": 2199,
-          "region": 675,
+          "world": 2206,
+          "region": 681,
           "realm": 42
         }
       }
@@ -143,7 +143,7 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/stormrage/124/261685116-avatar.jpg?alt=/wow/static/images/2d/avatar/52-0.jpg",
       "region": "us",
       "realm": "Stormrage",
-      "last_crawled_at": "2026-12-01T03:39:48.000Z",
+      "last_crawled_at": "2026-12-02T05:27:57.000Z",
       "profile_url": "https://raiderio.com/characters/us/stormrage/Undaüntëd",
       "profile_banner": "alliancebanner1",
       "mythic_plus_scores_by_season": [
@@ -1320,7 +1320,7 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/bleeding-hollow/225/261542881-avatar.jpg?alt=/wow/static/images/2d/avatar/1-1.jpg",
       "region": "us",
       "realm": "Bleeding Hollow",
-      "last_crawled_at": "2026-11-29T22:22:41.000Z",
+      "last_crawled_at": "2026-12-02T02:14:49.000Z",
       "profile_url": "https://raiderio.com/characters/us/bleeding-hollow/Alàthris",
       "profile_banner": "alliancebanner1",
       "mythic_plus_scores_by_season": [
@@ -1807,10 +1807,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-12-01T06:21:04.000Z",
-        "updated_at": "2026-12-01T06:21:04.000Z",
+        "created_at": "2026-12-02T03:51:43.000Z",
+        "updated_at": "2026-12-02T03:51:43.000Z",
         "source": "db",
-        "item_level_equipped": 334.562,
+        "item_level_equipped": 334.75,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -2400,10 +2400,10 @@
             ]
           },
           "trinket1": {
-            "item_id": 281215,
-            "item_level": 341,
-            "icon": "inv_misc_questionmark",
-            "name": "Twisted Horror's Tendril",
+            "item_id": 270173,
+            "item_level": 344,
+            "icon": "inv_121_trinket_raid_ulatek_trolltablet",
+            "name": "Zul'jin's Guillotine Technique",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -2419,9 +2419,9 @@
             "enchants": [],
             "enchants_detail": [],
             "bonuses": [
-              6652,
-              13334,
-              12856
+              42,
+              13335,
+              13848
             ]
           },
           "trinket2": {
@@ -3738,7 +3738,7 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/tichondrius/174/247294126-avatar.jpg?alt=/wow/static/images/2d/avatar/4-1.jpg",
       "region": "us",
       "realm": "Tichondrius",
-      "last_crawled_at": "2026-12-01T10:35:07.000Z",
+      "last_crawled_at": "2026-12-02T00:34:50.000Z",
       "profile_url": "https://raiderio.com/characters/us/tichondrius/Nøør",
       "profile_banner": "alliancebanner1",
       "mythic_plus_scores_by_season": [
@@ -4225,10 +4225,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-12-01T10:35:07.751Z",
-        "updated_at": "2026-12-01T10:35:07.751Z",
-        "source": "s3",
-        "item_level_equipped": 334,
+        "created_at": "2026-12-02T07:03:43.000Z",
+        "updated_at": "2026-12-02T07:03:43.000Z",
+        "source": "db",
+        "item_level_equipped": 334.562,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -4465,10 +4465,10 @@
             ]
           },
           "waist": {
-            "item_id": 244573,
-            "item_level": 331,
-            "icon": "inv_belt_leather_questbloodelf_b_01",
-            "name": "Silvermoon Agent's Utility Belt",
+            "item_id": 268256,
+            "item_level": 334,
+            "icon": "inv_belt_leather_raiddruidulatek_d_01",
+            "name": "Sash of the Forlorn Vessel",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -4479,20 +4479,24 @@
               "total": 0
             },
             "domination_shards": [],
-            "gems": [],
-            "gems_detail": [],
+            "gems": [
+              240900
+            ],
+            "gems_detail": [
+              {
+                "id": 240900,
+                "name": "16 Mast & 7 Haste",
+                "icon": "inv_12_profession_jewelcrafting_rare_gem_cut_nature_purple"
+              }
+            ],
             "enchants": [],
             "enchants_detail": [],
             "bonuses": [
-              12214,
-              13667,
-              12497,
-              13751,
-              14001,
-              12715,
-              8793,
-              13836,
-              13696
+              6652,
+              13695,
+              13662,
+              13334,
+              12854
             ]
           },
           "wrist": {
@@ -4557,7 +4561,7 @@
           "legs": {
             "item_id": 271527,
             "item_level": 334,
-            "enchant": 7937,
+            "enchant": 8159,
             "icon": "inv_pant_leather_raiddruidulatek_d_01",
             "name": "Enigmatic Dreamwatcher's Leggings",
             "item_quality": 4,
@@ -4574,13 +4578,13 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              7937
+              8159
             ],
             "enchants_detail": [
               {
-                "id": 240155,
-                "name": "41 Int & +% Mana",
-                "icon": "inv_12_tailoring_spellthread_violet_spellthread"
+                "id": 244641,
+                "name": "41 Agi/Str & 115 Sta",
+                "icon": "inv_12_profession_leatherworking_amani_armor_kit"
               }
             ],
             "bonuses": [
@@ -4792,7 +4796,8 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689
+              8689,
+              8052
             ],
             "enchants_detail": [
               {
@@ -9752,7 +9757,7 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/illidan/21/233682453-avatar.jpg?alt=/wow/static/images/2d/avatar/3-0.jpg",
       "region": "us",
       "realm": "Illidan",
-      "last_crawled_at": "2026-12-01T00:36:48.000Z",
+      "last_crawled_at": "2026-12-02T01:20:06.000Z",
       "profile_url": "https://raiderio.com/characters/us/illidan/Hashmaker",
       "profile_banner": "classbanner_paladin1",
       "mythic_plus_scores_by_season": [
@@ -10239,10 +10244,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-12-01T01:30:15.000Z",
-        "updated_at": "2026-12-01T01:30:15.000Z",
-        "source": "db",
-        "item_level_equipped": 337.625,
+        "created_at": "2026-12-01T00:36:49.653Z",
+        "updated_at": "2026-12-01T00:36:49.653Z",
+        "source": "s3",
+        "item_level_equipped": 337,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -10824,8 +10829,7 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689,
-              8052
+              8689
             ],
             "enchants_detail": [
               {
@@ -12136,7 +12140,7 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/zuljin/79/268282447-avatar.jpg?alt=/wow/static/images/2d/avatar/4-0.jpg",
       "region": "us",
       "realm": "Zul'jin",
-      "last_crawled_at": "2026-11-30T15:49:42.000Z",
+      "last_crawled_at": "2026-12-02T00:41:51.000Z",
       "profile_url": "https://raiderio.com/characters/us/zuljin/Hexxbone",
       "profile_banner": "alliancebanner1",
       "mythic_plus_scores_by_season": [
@@ -12623,10 +12627,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-12-01T01:30:15.000Z",
-        "updated_at": "2026-12-01T01:30:15.000Z",
-        "source": "db",
-        "item_level_equipped": 337.062,
+        "created_at": "2026-11-29T14:00:44.630Z",
+        "updated_at": "2026-11-29T14:00:44.630Z",
+        "source": "s3",
+        "item_level_equipped": 337,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -13234,8 +13238,7 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              3368,
-              8052
+              3368
             ],
             "enchants_detail": [],
             "bonuses": [
@@ -13263,8 +13266,7 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              3847,
-              8052
+              3847
             ],
             "enchants_detail": [],
             "bonuses": [
@@ -13337,7 +13339,7 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/stormrage/148/267828372-avatar.jpg?alt=/wow/static/images/2d/avatar/4-1.jpg",
       "region": "us",
       "realm": "Stormrage",
-      "last_crawled_at": "2026-11-30T22:08:42.000Z",
+      "last_crawled_at": "2026-12-02T00:24:53.000Z",
       "profile_url": "https://raiderio.com/characters/us/stormrage/Drób",
       "profile_banner": "classbanner_druid1",
       "mythic_plus_scores_by_season": [
@@ -13824,8 +13826,8 @@
         }
       ],
       "gear": {
-        "created_at": "2026-12-01T06:12:01.000Z",
-        "updated_at": "2026-12-01T06:12:01.000Z",
+        "created_at": "2026-12-02T05:34:01.000Z",
+        "updated_at": "2026-12-02T05:34:01.000Z",
         "source": "db",
         "item_level_equipped": 336.438,
         "item_level_total": 0,
@@ -14534,7 +14536,7 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/bleeding-hollow/165/267239845-avatar.jpg?alt=/wow/static/images/2d/avatar/3-0.jpg",
       "region": "us",
       "realm": "Bleeding Hollow",
-      "last_crawled_at": "2026-11-30T21:34:43.000Z",
+      "last_crawled_at": "2026-12-02T00:42:49.000Z",
       "profile_url": "https://raiderio.com/characters/us/bleeding-hollow/Hersin",
       "profile_banner": "alliancebanner1",
       "mythic_plus_scores_by_season": [
@@ -15021,10 +15023,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-30T21:34:43.767Z",
-        "updated_at": "2026-11-30T21:34:43.767Z",
-        "source": "s3",
-        "item_level_equipped": 337,
+        "created_at": "2026-12-02T06:29:56.000Z",
+        "updated_at": "2026-12-02T06:29:56.000Z",
+        "source": "db",
+        "item_level_equipped": 337.062,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -15639,7 +15641,8 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689
+              8689,
+              8052
             ],
             "enchants_detail": [
               {
@@ -15718,7 +15721,7 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/sargeras/137/151523209-avatar.jpg?alt=/wow/static/images/2d/avatar/4-1.jpg",
       "region": "us",
       "realm": "Sargeras",
-      "last_crawled_at": "2026-11-28T21:29:48.000Z",
+      "last_crawled_at": "2026-12-01T23:27:01.000Z",
       "profile_url": "https://raiderio.com/characters/us/sargeras/Deadscythe",
       "profile_banner": "alliancebanner1",
       "mythic_plus_scores_by_season": [
@@ -16988,7 +16991,7 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/sargeras/140/200908428-avatar.jpg?alt=/wow/static/images/2d/avatar/29-1.jpg",
       "region": "us",
       "realm": "Sargeras",
-      "last_crawled_at": "2026-11-21T04:05:25.000Z",
+      "last_crawled_at": "2026-12-01T23:32:45.000Z",
       "profile_url": "https://raiderio.com/characters/us/sargeras/Gazfrosty",
       "profile_banner": "alliancebanner1",
       "mythic_plus_scores_by_season": [
@@ -18130,7 +18133,7 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/tichondrius/243/243949043-avatar.jpg?alt=/wow/static/images/2d/avatar/29-0.jpg",
       "region": "us",
       "realm": "Tichondrius",
-      "last_crawled_at": "2026-11-28T23:46:43.000Z",
+      "last_crawled_at": "2026-12-02T05:03:59.000Z",
       "profile_url": "https://raiderio.com/characters/us/tichondrius/Gogi",
       "profile_banner": "alliancebanner1",
       "mythic_plus_scores_by_season": [
@@ -18617,10 +18620,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-29T02:01:03.000Z",
-        "updated_at": "2026-11-29T02:01:03.000Z",
-        "source": "db",
-        "item_level_equipped": 336.375,
+        "created_at": "2026-12-02T05:04:00.095Z",
+        "updated_at": "2026-12-02T05:04:00.095Z",
+        "source": "s3",
+        "item_level_equipped": 336,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -19098,10 +19101,10 @@
             ]
           },
           "trinket1": {
-            "item_id": 270164,
+            "item_id": 273649,
             "item_level": 341,
-            "icon": "inv_10_tailoring_bag1_color2",
-            "name": "Gebbo's Bottomless Bag",
+            "icon": "inv_7_0raid_necklace_14a",
+            "name": "Stormbound Emblem of Dazar",
             "item_quality": 4,
             "is_legendary": false,
             "is_azerite_armor": false,
@@ -19118,7 +19121,6 @@
             "enchants_detail": [],
             "bonuses": [
               6652,
-              13335,
               12856
             ]
           },
@@ -19166,8 +19168,7 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689,
-              8052
+              8689
             ],
             "enchants_detail": [
               {
@@ -25115,7 +25116,7 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/bleeding-hollow/232/116693992-avatar.jpg?alt=/wow/static/images/2d/avatar/6-0.jpg",
       "region": "us",
       "realm": "Bleeding Hollow",
-      "last_crawled_at": "2026-11-28T04:02:39.000Z",
+      "last_crawled_at": "2026-12-02T02:47:51.000Z",
       "profile_url": "https://raiderio.com/characters/us/bleeding-hollow/Shredomatic",
       "profile_banner": "classbanner_druid1",
       "mythic_plus_scores_by_season": [
@@ -25602,10 +25603,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-29T19:32:32.000Z",
-        "updated_at": "2026-11-29T19:32:32.000Z",
-        "source": "db",
-        "item_level_equipped": 335.812,
+        "created_at": "2026-11-25T19:14:33.210Z",
+        "updated_at": "2026-11-25T19:14:33.210Z",
+        "source": "s3",
+        "item_level_equipped": 335,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -26225,8 +26226,7 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689,
-              8052
+              8689
             ],
             "enchants_detail": [
               {
@@ -32148,11 +32148,11 @@
       "active_spec_role": "TANK",
       "gender": "male",
       "faction": "horde",
-      "achievement_points": 31020,
+      "achievement_points": 31045,
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/bleeding-hollow/212/252364244-avatar.jpg?alt=/wow/static/images/2d/avatar/6-0.jpg",
       "region": "us",
       "realm": "Bleeding Hollow",
-      "last_crawled_at": "2026-11-19T12:40:09.000Z",
+      "last_crawled_at": "2026-12-02T02:56:48.000Z",
       "profile_url": "https://raiderio.com/characters/us/bleeding-hollow/Lightpowa",
       "profile_banner": "hordebanner1",
       "mythic_plus_scores_by_season": [
@@ -32639,10 +32639,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-30T22:04:45.000Z",
-        "updated_at": "2026-11-30T22:04:45.000Z",
-        "source": "db",
-        "item_level_equipped": 329.812,
+        "created_at": "2026-12-02T02:56:54.358Z",
+        "updated_at": "2026-12-02T02:56:54.358Z",
+        "source": "s3",
+        "item_level_equipped": 330,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -32807,7 +32807,7 @@
           },
           "back": {
             "item_id": 268253,
-            "item_level": 328,
+            "item_level": 334,
             "icon": "inv_cape_leather_raidrogueulatek_d_01",
             "name": "Silken Voodoo Drape",
             "item_quality": 4,
@@ -32828,7 +32828,7 @@
               6652,
               13662,
               13334,
-              12852
+              12854
             ]
           },
           "chest": {
@@ -33169,8 +33169,7 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8039,
-              7143
+              8039
             ],
             "enchants_detail": [
               {
@@ -37918,7 +37917,7 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/area-52/25/241375001-avatar.jpg?alt=/wow/static/images/2d/avatar/3-1.jpg",
       "region": "us",
       "realm": "Area 52",
-      "last_crawled_at": "2026-11-29T18:13:41.000Z",
+      "last_crawled_at": "2026-12-02T00:27:49.000Z",
       "profile_url": "https://raiderio.com/characters/us/area-52/Minichong",
       "profile_banner": "alliancebanner1",
       "mythic_plus_scores_by_season": [
@@ -38405,10 +38404,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-30T01:31:08.000Z",
-        "updated_at": "2026-11-30T01:31:08.000Z",
-        "source": "db",
-        "item_level_equipped": 333.312,
+        "created_at": "2026-12-02T00:27:53.414Z",
+        "updated_at": "2026-12-02T00:27:53.414Z",
+        "source": "s3",
+        "item_level_equipped": 333,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -39033,8 +39032,7 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689,
-              5401
+              8689
             ],
             "enchants_detail": [
               {
@@ -39069,8 +39067,7 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689,
-              5400
+              8689
             ],
             "enchants_detail": [
               {
@@ -41476,7 +41473,7 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/illidan/150/234002582-avatar.jpg?alt=/wow/static/images/2d/avatar/3-0.jpg",
       "region": "us",
       "realm": "Illidan",
-      "last_crawled_at": "2026-11-28T21:29:51.000Z",
+      "last_crawled_at": "2026-12-01T22:36:47.000Z",
       "profile_url": "https://raiderio.com/characters/us/illidan/Hashmakr",
       "profile_banner": "",
       "use_animated_banner": false,
@@ -41964,10 +41961,10 @@
         }
       ],
       "gear": {
-        "created_at": "2026-11-28T21:29:51.888Z",
-        "updated_at": "2026-11-28T21:29:51.888Z",
-        "source": "s3",
-        "item_level_equipped": 334,
+        "created_at": "2026-12-02T01:52:48.000Z",
+        "updated_at": "2026-12-02T01:52:48.000Z",
+        "source": "db",
+        "item_level_equipped": 334.625,
         "item_level_total": 0,
         "artifact_traits": 0,
         "corruption": {
@@ -42560,7 +42557,8 @@
             "gems": [],
             "gems_detail": [],
             "enchants": [
-              8689
+              8689,
+              8052
             ],
             "enchants_detail": [
               {
@@ -58997,7 +58995,7 @@
       "thumbnail_url": "https://render.worldofwarcraft.com/us/character/area-52/207/250587087-avatar.jpg?alt=/wow/static/images/2d/avatar/4-1.jpg",
       "region": "us",
       "realm": "Area 52",
-      "last_crawled_at": "2026-11-13T07:42:55.000Z",
+      "last_crawled_at": "2026-12-02T07:06:01.000Z",
       "profile_url": "https://raiderio.com/characters/us/area-52/Andywar",
       "profile_banner": "alliancebanner1",
       "mythic_plus_scores_by_season": [
